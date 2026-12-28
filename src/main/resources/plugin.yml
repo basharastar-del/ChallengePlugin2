@@ -1,0 +1,9 @@
+name: ChallengePlugin
+version: 1.0
+main: com.pvortex.challenge.ChallengePlugin
+api-version: '1.21'
+author: pVorteX
+commands:
+  chal:
+    description: Control the color and inventory challenge
+    usage: /chal <start|stop>
